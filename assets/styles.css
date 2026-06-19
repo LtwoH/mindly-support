@@ -88,11 +88,21 @@ p {
   font-size: 18px;
 }
 
+.secondary-language {
+  margin-top: -4px;
+  font-size: 16px;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
   margin-top: 26px;
+}
+
+.actions.compact {
+  margin-top: 18px;
+  margin-bottom: 16px;
 }
 
 .button {
